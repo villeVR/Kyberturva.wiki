@@ -1,5 +1,5 @@
 Welcome to the Kyberturva wiki!
-Vmvare NAT-verkossa on valmiina TCP/IP-verkko ydinpalvelut. Koulun koneissa verkko on seuraavanlainen.
+VMware NAT-verkossa on valmiina TCP/IP-verkko ydinpalvelut. Koulun koneissa verkko on seuraavanlainen.
 ![Vmvare verkko drawio](https://github.com/HeikkiMaki/Kyberturva/assets/162703233/bb171b38-c730-40b7-a03d-2f8fd00bfeb4)
  
  
@@ -9,7 +9,7 @@ DNS-palvemien tehtävä on kertoa, mistä IP-osoitteesta palvelin löytyy. Esime
 Kun rakennetaan Windows-toimialue (domain) ensin asennetaan hakemistopalvelin (Active Directory), jonka asennuksen yhteydessä luodaan toimialueen DNS-palvelin. Kaikissa toimialueissa liitettävissä koneissa ensisijaisena DNS-palvelimena pitää olla tämän palvelimen IP-osoite. Esimerkiksi `192.168.196.10` . Jotta AD:n DNS-palvelin löytäisi luokan DNS-palvelimet, sen asetuksiin on määriteltävä **forward**-palvelimiksi luokan DNS-palvelimet `10.66.0.2` ja `10.66.0.3` . Forwarder-palvelimeksi voi tarvittaessa myös määritellä VMWaren DNS-palvelimen `192.168.196.2` , koska siitä on forward-määritys luokan palvelimiin.
  
 ## DHCP-palvelin
-VMWaren Nat-verkossa on DHCP-palvelin (Dynamic Host Configuration Protocol). Sen tehtävänä on antaa koneille niiden tarvitsemat IP-asetukset.
+VMwaren Nat-verkossa on DHCP-palvelin (Dynamic Host Configuration Protocol). Sen tehtävänä on antaa koneille niiden tarvitsemat IP-asetukset.
  
 * IP-osoite
 * Verkkopeite
