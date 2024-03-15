@@ -16,7 +16,7 @@ VMWaren Nat-verkossa on DHCP-palvelin (Dynamic Host Configuration Protocol). Sen
 * Reitittimen (default gateway) IP-osoite
 * DNS-palvelimen IP-osoite
  
-Valitettavasti VMWaren DHCP ei osaa antaa AD-palvelimeen intergroidun DNS-palvelimen IP-osoitetta. Siksi toimialueeseen liitettävien tietokoneiden on käytettävä kiinteitä IP-asetuksia, Esimerkin **CyberWs1**-koneen asetuksiksi määritellään:
+Valitettavasti VMwaren DHCP ei osaa antaa AD-palvelimeen intergroidun DNS-palvelimen IP-osoitetta. Siksi toimialueeseen liitettävien tietokoneiden on käytettävä kiinteitä IP-asetuksia, Esimerkin **CyberWs1**-koneen asetuksiksi määritellään:
  
 * IP-osoite: 192.168.196.30 (jokin käyttämätön osoite jonka viimeinen numero on alle 128)
 * Verkkobittien määrä: 24
