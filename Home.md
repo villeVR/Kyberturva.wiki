@@ -41,4 +41,4 @@ Router operates between networks. VMWare's Gateway `192.168.196.2` connects the 
 ## NAT-prosessi
 Reittimeen on intergroitu NAT-palvelu (Network Address Translation), joka muuttaa VMWare-verkon käyttämät IP-osoittee oikeian koneen käyttämäksi IP-osoitteeksi.
 
-NAT (Network Address Translation) process converts private IP addresses used in VMWare's internal network to addresses used in the physical network. To be precise the NAT in VMWare is NAPT process which translates virtual machines IP addresses to real computer (ie. VMWare Host) IP address and varying the port number so that many VMWare quests can use the same IP when connecting to the internet. 
+NAT (Network Address Translation) process converts private IP addresses used in VMWare's internal network to addresses used in the physical network. To be precise the NAT in VMWare is NAPT process (Network Address and Port Translation) or sometimes simply called PAT (Port Address Translation) which translates virtual machines IP addresses to real computer (ie. VMWare Host) IP address and varying the port number so that many VMWare quests can use the same IP when connecting to the internet.
