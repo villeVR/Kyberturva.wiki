@@ -1,7 +1,7 @@
 Welcome to the Kyberturva wiki!
 VMware NAT-verkossa on valmiina TCP/IP-verkko ydinpalvelut. Koulun koneissa verkko on seuraavanlainen.
-![Vmvare verkko drawio](https://github.com/HeikkiMaki/Kyberturva/assets/162703233/bb171b38-c730-40b7-a03d-2f8fd00bfeb4)
- 
+![Vmvare verkko](https://github.com/villeVR/Kyberturva/assets/163511341/3ab55683-966e-48e7-a091-a22c98e61901)
+
  
 ## DNS-palvelimet
 DNS-palvemien tehtävä on kertoa, mistä IP-osoitteesta palvelin löytyy. Esimerkiski jos käyttäjä kirjoittaa selaimen osoiteriville **www.raseko.fi**, selain ottaa yhteyden tietokoneen asetuksiin määriteltyyn DNS-palvelimeen ja kysyy siltä, mikä IP-osoite [www.raseko.fi-koneelle](https://www.raseko.fi-koneelle/) on. Jos oman koneen asetuksissa määritelty DNS-palvelin ei tiedä vastausta, se välittää kysymyksen eteenpäin seuraavalle DNS-palvelimelle. Oletuksena DNS-palvelimena on VMwaren DNS-palvelin. Se välittää kysymyksen edelleen luokan DNS-palvelimille. Jos ne eivät osaa vastata kysymys menee Rasekon Internet-operaattorin DNS-palvelimelle.
